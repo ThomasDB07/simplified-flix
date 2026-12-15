@@ -303,3 +303,22 @@ footer {
     width: 320px;
   }
 }
+/* Message shown when there are no results or an error (added for script.js) */
+.movies-grid__message {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 18px;
+  color: #333;
+  padding: 40px 0;
+}
+
+/* Small phones: let the search bar shrink to fit the screen */
+@media (max-width: 400px) {
+  .search-form__input {
+    width: 100%;
+  }
+  .controls {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
