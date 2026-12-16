@@ -18,6 +18,7 @@ body {
 }
 
 /* this property will allow us to control the angle of the gradient of the navbar */
+
 @property --nav-angle {
   syntax: "<angle>"; /* declares that valid values for this prop must be a css angle (e.g 135deg, 2rad)*/
   inherits: false; /* decendants don't inherit this value. */
@@ -37,7 +38,9 @@ nav {
   color: white;
   padding: 12px 24px 24px;
   display: grid;
+  
   /* 1fr auto 1fr keeps the middle column centered no matter how wide .logo is */
+
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   border-radius: 0 0 20% 20%;
@@ -212,6 +215,7 @@ main {
 }
 
 /* Placeholder for broken images */
+
 .movie-card__poster-placeholder {
   width: 100%;
   aspect-ratio: 2 / 3;
@@ -301,5 +305,27 @@ footer {
   }
   .search-form__input {
     width: 320px;
+  }
+}
+
+/* Message shown when there are no results or an error (added for script.js) */
+
+.movies-grid__message {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 18px;
+  color: #333;
+  padding: 40px 0;
+}
+
+/* Small phones: let the search bar shrink to fit the screen */
+
+@media (max-width: 400px) {
+  .search-form__input {
+    width: 100%;
+  }
+  .controls {
+    flex-direction: column;
+    gap: 8px;
   }
 }
